@@ -9,7 +9,6 @@ const projectLinks = [
  ["SavLink","/projects/savlink","Device connectivity"],
  ["Savvix","/projects/savvix","AI & community app"],
  ["SmartHomes Malawi","/projects/smarthomes","Real estate platform"],
- ["Savvrix","/projects/savvrix","AI assistant prototype"],
  ["Cumpass AI","/projects/cumpass-ai","Campus chatbot"]
 ];
 

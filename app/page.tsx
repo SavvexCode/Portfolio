@@ -4,9 +4,8 @@ import { Reveal } from "@/components/reveal";
 
 const projects = [
  { n:"01", name:"SavLink", category:"SYSTEMS & DEVICE CONNECTIVITY", description:"A device-to-device storage platform designed to make a remote computer feel like a drive inside Windows Explorer.", stack:["C++","WinFsp","Android"], href:"/projects/savlink", icon:Network, status:"In development", featured:true },
- { n:"02", name:"Savvix", category:"AI-POWERED SOCIAL & PRODUCTIVITY APP", description:"A mobile-first platform bringing together community spaces, messaging, AI assistance and personal settings.", stack:["React","Capacitor","Supabase"], href:"/projects/savvix", icon:Smartphone, status:"Active build", featured:true },
+ { n:"02", name:"Savvix", category:"AI-POWERED SOCIAL & PRODUCTIVITY APP", description:"A mobile-first AI and community platform with messaging, user accounts, community spaces and an assistant powered by its app and AI backend.", stack:["React","Capacitor","Supabase","Flask"], href:"/projects/savvix", icon:Smartphone, status:"Active build", featured:true },
  { n:"03", name:"SmartHomes Malawi", category:"REAL ESTATE PLATFORM", description:"A property discovery platform concept with listing workflows, authentication and a structured backend.", stack:["Next.js","TypeScript","PostgreSQL"], href:"/projects/smarthomes", icon:Building2, status:"In progress", featured:false },
- { n:"04", name:"Savvrix", category:"AI ASSISTANT PROTOTYPE", description:"An early conversational assistant prototype combining local response handling with a generative AI fallback.", stack:["Python","Flask","Gemini API"], href:"/projects/savvrix", icon:Bot, status:"Prototype", featured:false },
  { n:"05", name:"Cumpass AI", category:"CAMPUS INFORMATION CHATBOT", description:"A lightweight campus chatbot experiment built to answer common student questions about services, directions and campus life.", stack:["Python","Flask","JavaScript"], href:"/projects/cumpass-ai", icon:Sparkles, status:"Prototype", featured:false }
 ];
 
