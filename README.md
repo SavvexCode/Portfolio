@@ -23,10 +23,14 @@ npm run build
 npm start
 ```
 
-## Deployment
-Designed for deployment as a Next.js web service on Render.
+## Render deployment settings
+- Runtime: Node
+- Build command: `npm install && npm run build`
+- Start command: `npm start`
+- Branch: `main`
+- Region: Frankfurt (closest available Render region to Malawi)
 
-## Notes
-- Replace `public/images/sukuna-placeholder.jpg` with Savestar's own portrait before public launch.
+## Before public launch
+- Replace `public/images/sukuna-placeholder.jpg` with Savestar's own portrait.
 - Add verified email and LinkedIn details when available.
 - Project descriptions intentionally distinguish work in development from completed work.
