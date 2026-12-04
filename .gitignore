@@ -4,6 +4,7 @@
 .pnp.*
 # next
 /.next/
+/.next-prod/
 /.next-build/
 /out/
 /build

@@ -28,7 +28,9 @@ npm start
 - Build command: `npm install && npm run build`
 - Start command: `npm start`
 - Branch: `main`
-- Region: Frankfurt (closest available Render region to Malawi)
+- Region: Frankfurt
+
+Production builds use a separate output directory so the development server can remain open without interfering with the production build.
 
 ## Before public launch
 - Replace `public/images/sukuna-placeholder.jpg` with Savestar's own portrait.
