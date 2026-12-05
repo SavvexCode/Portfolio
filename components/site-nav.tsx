@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { Menu, X, ArrowUpRight, ChevronDown } from "lucide-react";
 
 const links = [["/","Home"],["/about","About"],["/skills","Focus"],["/contact","Contact"]];
@@ -44,7 +45,7 @@ export function SiteNav(){
       </nav>
       <button className="menu-toggle" type="button" aria-label={open?"Close navigation":"Open navigation"} aria-expanded={open} aria-controls="mobile-site-menu" onClick={()=>setOpen(v=>!v)}>{open?<X size={20}/>:<Menu size={20}/>}</button>
     </div>
-    {open&&<div className="mobile-nav-backdrop">
+    {open&&typeof document!=="undefined"&&createPortal(<div className="mobile-nav-backdrop">
       <button className="mobile-nav-scrim" type="button" aria-label="Close navigation" onClick={()=>setOpen(false)}/>
       <nav id="mobile-site-menu" className="mobile-nav-panel" aria-label="Mobile navigation">
         <div className="mobile-nav-head"><span>MENU</span><button type="button" onClick={()=>setOpen(false)} aria-label="Close menu"><X size={18}/></button></div>
@@ -52,6 +53,6 @@ export function SiteNav(){
         <div className="mobile-nav-section"><span className="mobile-nav-label">PROJECTS</span><Link href="/projects" className={path==="/projects"?"mobile-nav-link active":"mobile-nav-link"}><span className="mobile-nav-index">01</span>All projects<ArrowUpRight size={15}/></Link>{projectLinks.map(([name,href,desc],i)=><Link href={href} key={href} className={path===href?"mobile-nav-link sub active":"mobile-nav-link sub"}><span className="mobile-nav-index">0{i+2}</span><span className="mobile-nav-project-copy"><strong>{name}</strong><small>{desc}</small></span><ArrowUpRight size={15}/></Link>)}</div>
         <Link href="/contact" className="mobile-nav-contact">Let's talk <ArrowUpRight size={15}/></Link>
       </nav>
-    </div>}
+    </div>,document.body)}
   </header>;
 }
