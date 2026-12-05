@@ -192,3 +192,29 @@ body{background:#050608;color:var(--text);font-family:'Space Grotesk',Arial,sans
  .detail-hero{padding:72px 22px 55px}.detail-body{padding:45px 22px 65px}.detail-actions{flex-direction:column;align-items:stretch}.detail-actions .button{width:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nav-dropdown,.mobile-nav-panel{animation:none}.home-project-card,.project-card,.button{transition:none}}
+
+
+/* Navigation reset: simple, tactile menu inspired by Savvix profile/settings navigation. */
+.nav-dropdown{width:270px;padding:10px;border-radius:12px;background:#0c0e12;border:1px solid rgba(225,232,242,.12);box-shadow:0 18px 48px rgba(0,0,0,.48)}
+.dropdown-heading{padding:8px 10px 12px;color:#7f8b9b;font:600 9px 'DM Mono',monospace;letter-spacing:.14em}
+.dropdown-project{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 10px;border-radius:8px;color:#cbd2dc;border-bottom:1px solid rgba(225,232,242,.055)}
+.dropdown-project:last-child{border-bottom:0}
+.dropdown-project strong,.dropdown-project small{display:block}
+.dropdown-project strong{font-size:12px;font-weight:600}
+.dropdown-project small{margin-top:3px;color:#778291;font-size:10px}
+.dropdown-project>svg{flex:none;color:#778da9}
+.dropdown-project:hover,.dropdown-project.active{background:rgba(66,103,153,.13);color:#eef4fc}
+.dropdown-project.all-projects{font-size:11px;color:#b7c8df}
+.mobile-nav-backdrop{inset:70px 0 0;background:rgba(0,0,0,.58);backdrop-filter:blur(3px)}
+.mobile-nav-panel{width:min(340px,88vw);padding:20px 18px 28px;background:#0b0c0f;border-left:1px solid rgba(225,232,242,.1);box-shadow:-16px 0 48px rgba(0,0,0,.42)}
+.mobile-nav-head{padding-bottom:15px;color:#8b96a5}
+.mobile-nav-head button{width:36px;height:36px;border-radius:9px;background:#15171c;border:1px solid rgba(225,232,242,.1);color:#dce2eb}
+.mobile-nav-section{padding:20px 0 5px}
+.mobile-nav-label{margin:0 0 9px 9px;color:#697586;font:600 9px 'DM Mono',monospace;letter-spacing:.14em}
+.mobile-nav-link{display:flex;justify-content:space-between;align-items:center;min-height:46px;padding:11px 10px;border-bottom:1px solid rgba(225,232,242,.065);border-radius:7px;color:#b8c0cc;font-size:14px;font-weight:500}
+.mobile-nav-link>svg{color:#73839a}
+.mobile-nav-link:hover,.mobile-nav-link.active{background:rgba(60,91,133,.16);color:#e5edf8}
+.mobile-nav-link.active{box-shadow:inset 2px 0 #477bc1}
+.mobile-nav-link.sub{padding-left:19px;font-size:13px;color:#929dab}
+.mobile-nav-contact{display:flex;justify-content:space-between;align-items:center;margin-top:23px;padding:13px 14px;border:1px solid rgba(78,119,177,.27);border-radius:8px;background:rgba(36,75,130,.2);color:#e3ecf9;font-size:13px;font-weight:600}
+@media(max-width:700px){.mobile-nav-backdrop{inset:70px 0 0}.mobile-nav-panel{width:min(340px,88vw);height:100%;}}
